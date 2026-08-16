@@ -1,0 +1,14 @@
+{
+  "name": "Light",
+  "description": "Default light theme. Colourblind-safe Okabe-Ito palette, balanced for on-screen review.",
+  "params": {
+    "darkmode": false,
+    "palette": "okabe-ito",
+    "point_size": 4.0,
+    "point_alpha": 0.85,
+    "label_font_size": 12.0,
+    "label_outline": true,
+    "figsize": [10.0, 10.0],
+    "dpi": 150
+  }
+}

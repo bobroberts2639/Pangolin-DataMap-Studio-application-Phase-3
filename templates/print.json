@@ -1,0 +1,14 @@
+{
+  "name": "Print",
+  "description": "300 DPI with small dense points and muted colours, for figures in a paper or report.",
+  "params": {
+    "darkmode": false,
+    "palette": "tol-muted",
+    "point_size": 2.5,
+    "point_alpha": 0.7,
+    "label_font_size": 9.0,
+    "label_outline": false,
+    "figsize": [8.0, 8.0],
+    "dpi": 300
+  }
+}

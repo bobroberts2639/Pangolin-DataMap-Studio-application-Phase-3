@@ -1,0 +1,15 @@
+[project]
+name = "datamap-studio"
+version = "0.1.0"
+description = "Desktop app for building heavily customizable datamaps (datamapplot-based)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+# Runtime pins live in requirements.txt (versions frozen; hash-pinning in packaging phase).
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.setuptools]
+packages = ["core", "app"]

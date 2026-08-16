@@ -1,0 +1,14 @@
+{
+  "name": "Dark",
+  "description": "Dark background with the pastel Set2 palette, which holds contrast better than saturated hues on black.",
+  "params": {
+    "darkmode": true,
+    "palette": "brewer-set2",
+    "point_size": 4.0,
+    "point_alpha": 0.9,
+    "label_font_size": 12.0,
+    "label_outline": true,
+    "figsize": [10.0, 10.0],
+    "dpi": 150
+  }
+}

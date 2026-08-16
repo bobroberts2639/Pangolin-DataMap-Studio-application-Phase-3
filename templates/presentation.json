@@ -1,0 +1,14 @@
+{
+  "name": "Presentation",
+  "description": "Large type and points for projection: readable from the back of a room.",
+  "params": {
+    "darkmode": false,
+    "palette": "tol-bright",
+    "point_size": 7.0,
+    "point_alpha": 0.9,
+    "label_font_size": 18.0,
+    "label_outline": true,
+    "figsize": [16.0, 9.0],
+    "dpi": 150
+  }
+}

@@ -1,0 +1,28 @@
+# DataMap Studio — pinned runtime dependencies (all MIT/BSD/Apache licensed).
+#
+# NOTE: numpy/pandas/matplotlib pins were verified against an installed
+# environment. The remaining pins could NOT be lock-verified in the build
+# session (package index unreachable); on first networked install, run
+#   pip install -r requirements.txt && pip freeze > requirements.lock
+# and adjust if a resolver conflict appears. Hash-pinning
+# (pip-compile --generate-hashes) happens in the packaging phase.
+
+numpy==2.2.6            # BSD-3
+pandas==2.3.3           # BSD-3
+matplotlib==3.10.9      # PSF/BSD-style
+scikit-learn==1.6.1     # BSD-3 (HDBSCAN clustering)
+umap-learn==0.5.7       # BSD-3 (seeded 2D layout)
+datamapplot==0.4.2      # MIT  (static + interactive rendering)
+pyarrow==19.0.1         # Apache-2.0 (parquet metadata)
+# colorcet is OPTIONAL. The colourblind-safe categorical palettes in
+# core/palettes.py are vendored as explicit hex values (no dependency, and
+# pinned against library drift). Install colorcet only to add its CBL/CBD maps.
+# colorcet==3.1.0       # CC-BY/BSD-style
+
+# Dev / test
+pytest==8.3.5           # MIT
+
+# Phase 2 (GUI) — PySide6 chosen over PyQt6 (GPL) for license compatibility.
+# QtWebEngine ships in PySide6-Addons; the app degrades to a static PNG
+# preview if it is absent.
+PySide6==6.8.2          # LGPL
